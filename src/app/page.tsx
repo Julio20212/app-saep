@@ -38,7 +38,7 @@ export default function Home() {
         </button>
       </form>
       <div style={{ marginTop: '20px' }}>
-        <Link href="/registro" className="text-blue-500 hover:underline">
+        <Link href="/registro/" className="text-blue-500 hover:underline">
           Não tem uma conta? Cadastre-se
         </Link>
       </div>

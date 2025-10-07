@@ -1,6 +1,6 @@
 export interface ProdutoForm {
     nome: string;
-    descricao?: string;
+    descricao: string;
     preco: string | number;
     url: string;
 }

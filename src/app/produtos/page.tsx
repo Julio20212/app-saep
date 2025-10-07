@@ -4,7 +4,7 @@ import NavBar from '../components/Navbar';
 import { withAuth } from '../components/withAuth';
 import { useProdutos } from '../hooks/useProdutos';
 
-function PaginaProdutos() {
+function Produtos() {
   const { produtos, handleDelete, handleAdd, handleEdit } = useProdutos();
 
   return (
@@ -43,4 +43,4 @@ function PaginaProdutos() {
   );
 }
 
-export default withAuth(PaginaProdutos);
+export default withAuth(Produtos);
